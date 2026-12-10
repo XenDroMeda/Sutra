@@ -1,0 +1,10 @@
+{
+  "name": "sutra-wedding",
+  "version": "1.0.0",
+  "description": "SUTRA — Commercial Indian Wedding Concierge & Interactive Couple Workspace",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}

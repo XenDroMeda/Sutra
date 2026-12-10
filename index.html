@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SUTRA — Just Get Married. We'll Handle Everything Else.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/themes.css" />
+</head>
+<body class="palette-ivory font-ui antialiased">
+
+  <!-- STICKY HERITAGE HEADER + SCROLL-SCRUBBED GOLDEN SUTRA THREAD -->
+  <header class="sticky top-0 z-40 border-b backdrop-blur-md" style="border-color: var(--border-hairline); background-color: color-mix(in srgb, var(--bg-page) 92%, transparent);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Sacred Lotus Brand Mark -->
+      <a href="index.html" class="flex items-center gap-3 shrink-0 group">
+        <div class="w-9 h-9 rounded-xl btn-primary flex items-center justify-center shadow-sm">
+          <svg class="w-5 h-5" style="color: var(--stage-zari);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 3c1.6 2.8 3.2 4.8 3.2 7.2A3.2 3.2 0 118.8 10.2C8.8 7.8 10.4 5.8 12 3z" stroke-linejoin="round"/>
+            <path d="M12 13.4c2.8-1.5 5.4-1.5 7.4-.1-1.2 2.6-3.7 4.4-7.4 4.4s-6.2-1.8-7.4-4.4c2-1.4 4.6-1.4 7.4.1z" stroke-linejoin="round"/>
+            <path d="M6 20.5h12" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <div class="font-editorial text-lg font-bold tracking-[0.2em]">SUTRA</div>
+          <div class="text-[10px] uppercase tracking-widest font-medium" style="color: var(--accent-zari);">Wedding Concierge</div>
+        </div>
+      </a>
+
+      <!-- Multi-Page Navigation -->
+      <nav class="hidden md:flex items-center gap-6 text-xs font-medium" style="color: var(--ink-secondary);">
+        <a href="#vibe" class="hover:opacity-75 transition">Your Day</a>
+        <a href="#ceremonies" class="hover:opacity-75 transition">Ceremonies</a>
+        <a href="portal.html" class="font-semibold hover:opacity-75 transition" style="color: var(--accent-maroon);">My Wedding Space</a>
+        <a href="patrika.html" class="hover:opacity-75 transition">Digital Patrika</a>
+        <a href="#packages" class="hover:opacity-75 transition">Packages</a>
+      </nav>
+
+      <!-- 5 Wedding Themes + CTA -->
+      <div class="flex items-center gap-2.5">
+        <div class="inline-flex items-center gap-1 p-1 rounded-full" style="background-color: var(--bg-subtle); border: 1px solid var(--border-hairline);" title="Choose Your Wedding Theme">
+          <button id="theme-ivory" onclick="SutraStore.applyTheme('ivory')" title="Silk Ivory (Pheras)" class="w-5 h-5 rounded-full cursor-pointer transition-transform" style="background: #FBF8F3; border: 2px solid #7C1D26;"></button>
+          <button id="theme-marigold" onclick="SutraStore.applyTheme('marigold')" title="Haldi Sunshine" class="w-5 h-5 rounded-full cursor-pointer transition-transform" style="background: #FBBF24; border: 1.5px solid #9A3412;"></button>
+          <button id="theme-mehendi" onclick="SutraStore.applyTheme('mehendi')" title="Mehendi Emerald" class="w-5 h-5 rounded-full cursor-pointer transition-transform" style="background: #10B981; border: 1.5px solid #065F46;"></button>
+          <button id="theme-jaipur" onclick="SutraStore.applyTheme('jaipur')" title="Royal Jaipur Rose" class="w-5 h-5 rounded-full cursor-pointer transition-transform" style="background: #F472B6; border: 1.5px solid #9D174D;"></button>
+          <button id="theme-velvet" onclick="SutraStore.applyTheme('velvet')" title="Sangeet Velvet" class="w-5 h-5 rounded-full cursor-pointer transition-transform" style="background: #180E14; border: 1.5px solid #E9BC62;"></button>
+        </div>
+
+        <button onclick="openModal('Gold Sovereign')" class="px-4 py-2 rounded-xl btn-primary text-xs font-semibold tracking-wide cursor-pointer">
+          Plan My Wedding
+        </button>
+      </div>
+    </div>
+
+    <!-- Scroll-Scrubbed Golden Sutra Thread -->
+    <div class="relative w-full h-[2.5px]" style="background-color: var(--border-hairline);">
+      <div id="scroll-sutra-fill" class="h-full" style="width: 0%; background: linear-gradient(90deg, var(--accent-maroon), var(--accent-zari), var(--sem-emerald));"></div>
+    </div>
+  </header>
+
+  <!-- DECORATIVE HERITAGE TORAN -->
+  <div class="w-full overflow-hidden pointer-events-none select-none opacity-85" aria-hidden="true">
+    <svg viewBox="0 0 1200 28" preserveAspectRatio="none" class="w-full h-5 sm:h-7 block">
+      <defs>
+        <pattern id="toran-arch" x="0" y="0" width="120" height="28" patternUnits="userSpaceOnUse">
+          <path d="M0 0 Q60 26 120 0" fill="none" stroke="var(--accent-zari)" stroke-width="1.2" stroke-opacity="0.48"/>
+          <circle cx="60" cy="14" r="3" fill="var(--accent-zari)" fill-opacity="0.72"/>
+          <circle cx="30" cy="9.5" r="2" fill="var(--accent-maroon)" fill-opacity="0.6"/>
+          <circle cx="90" cy="9.5" r="2" fill="var(--accent-maroon)" fill-opacity="0.6"/>
+          <circle cx="0" cy="2" r="2.2" fill="var(--sem-emerald)" fill-opacity="0.58"/>
+        </pattern>
+      </defs>
+      <rect width="1200" height="28" fill="url(#toran-arch)"/>
+    </svg>
+  </div>
+
+  <!-- HERO: JOYFUL WEDDING CELEBRATION -->
+  <section data-chapter="Welcome" class="relative overflow-hidden border-b" style="border-color: var(--border-hairline);">
+    <canvas id="zari-canvas" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+
+    <!-- Scroll-Linked Mandala Watermark -->
+    <div id="hero-mandala-wrap" class="absolute -right-28 -top-24 w-[560px] h-[560px] pointer-events-none opacity-[0.08]" style="color: var(--accent-zari); will-change: transform;">
+      <svg viewBox="0 0 200 200" class="w-full h-full mandala-spin" fill="none" stroke="currentColor">
+        <circle cx="100" cy="100" r="94" stroke-width="0.6" stroke-dasharray="4 4"/>
+        <circle cx="100" cy="100" r="76" stroke-width="0.9"/>
+        <circle cx="100" cy="100" r="54" stroke-width="0.6" stroke-dasharray="2 3"/>
+        <g class="mandala-spin-rev">
+          <polygon points="100,10 122,78 190,100 122,122 100,190 78,122 10,100 78,78" stroke-width="0.8"/>
+          <polygon points="100,26 116,84 174,100 116,116 100,174 84,116 26,100 84,84" stroke-width="0.6" transform="rotate(22.5 100 100)"/>
+          <polygon points="100,26 116,84 174,100 116,116 100,174 84,116 26,100 84,84" stroke-width="0.6" transform="rotate(45 100 100)"/>
+        </g>
+        <circle cx="100" cy="100" r="18" stroke-width="1"/>
+      </svg>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-[11px] uppercase tracking-wider font-semibold" style="background-color: var(--accent-zari-bg); color: var(--accent-zari); border: 1px solid var(--accent-zari-border);">
+            <span class="w-1.5 h-1.5 rounded-full live-dot" style="background-color: var(--accent-maroon);"></span>
+            <span>For Couples &amp; Families Who Just Want to Celebrate</span>
+          </div>
+
+          <h1 class="font-editorial text-4xl sm:text-5xl lg:text-[3.55rem] font-semibold tracking-tight leading-[1.08]">
+            Just get married.<br />
+            <span class="italic font-normal" style="color: var(--accent-maroon);">We'll handle everything behind it.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg leading-relaxed max-w-xl" style="color: var(--ink-secondary);">
+            No chasing florists at 6 AM. No awkward cash envelopes at midnight. SUTRA gently confirms every vendor, protects your payments, and keeps your family smiling on the dance floor.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="portal.html" class="px-6 py-3.5 rounded-xl btn-primary text-sm font-semibold inline-flex items-center gap-2">
+              <span>Open My Wedding Space</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+            </a>
+            <a href="patrika.html" class="px-5 py-3.5 rounded-xl btn-secondary text-sm font-semibold inline-flex items-center gap-2">
+              <span>Preview Digital Patrika</span>
+            </a>
+            <button onclick="SutraMotion.tossPetals()" class="px-4 py-3.5 rounded-xl btn-secondary text-sm font-semibold cursor-pointer">
+              Shower Marigolds ✨
+            </button>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 max-w-md pt-4 border-t text-xs" style="border-color: var(--border-hairline); color: var(--ink-muted);">
+            <div><strong class="font-editorial text-lg block" style="color: var(--ink-primary);">0 Stress</strong>For parents &amp; hosts</div>
+            <div><strong class="font-editorial text-lg block" style="color: var(--accent-zari);">100% Safe</strong>Vendor advances</div>
+            <div><strong class="font-editorial text-lg block" style="color: var(--sem-emerald);">All Rituals</strong>Haldi to Vidaai</div>
+          </div>
+        </div>
+
+        <!-- Right Interactive Royal Jharokha Celebration Stage -->
+        <div id="hero-stage-wrap" class="lg:col-span-6" style="will-change: transform;">
+          <div class="rounded-3xl stage-frame overflow-hidden float-slow relative p-6 sm:p-8">
+            <div class="absolute top-0 left-0 right-0 h-1.5" style="background: linear-gradient(90deg, #7C1D26 0%, #E9BC62 50%, #7C1D26 100%);"></div>
+
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs mb-6">
+              <span id="hero-couple-badge" class="font-editorial italic text-base" style="color: var(--stage-zari);">Ananya &amp; Kabir • Udaipur</span>
+              <span class="px-3 py-1 rounded-full text-[11px] font-mono-num" style="background: rgba(233,188,98,0.14); color: var(--stage-zari); border: 1px solid rgba(233,188,98,0.28);">
+                Countdown: <strong id="live-countdown">Calculating…</strong>
+              </span>
+            </div>
+
+            <!-- Animated Mandap & Diyas SVG -->
+            <div class="relative rounded-2xl stage-pill p-5 overflow-hidden mb-5">
+              <svg viewBox="0 0 420 180" class="w-full h-44" fill="none">
+                <circle cx="48" cy="28" r="2" fill="#E9BC62" class="star-twinkle"/>
+                <circle cx="110" cy="18" r="1.5" fill="#FBF8F3" class="star-twinkle-2"/>
+                <circle cx="315" cy="24" r="1.8" fill="#E9BC62" class="star-twinkle"/>
+                <circle cx="372" cy="36" r="1.5" fill="#FBF8F3" class="star-twinkle-2"/>
+
+                <path d="M 85 162 L 85 68 Q 85 32 135 28 Q 210 14 210 14 Q 210 14 285 28 Q 335 32 335 68 L 335 162" stroke="#E9BC62" stroke-width="2.2" stroke-opacity="0.85"/>
+                <path d="M 102 162 L 102 74 Q 102 44 210 26 Q 318 44 318 74 L 318 162" stroke="#F48FB1" stroke-width="1.2" stroke-opacity="0.55" stroke-dasharray="4 4"/>
+
+                <g class="sway-garland">
+                  <path d="M 122 52 Q 165 84 210 52" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M 210 52 Q 255 84 298 52" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+                  <circle cx="165" cy="68" r="4" fill="#FBBF24"/>
+                  <circle cx="255" cy="68" r="4" fill="#FBBF24"/>
+                </g>
+
+                <ellipse cx="210" cy="154" rx="44" ry="8" fill="#E9BC62" fill-opacity="0.16"/>
+                <rect x="188" y="144" width="44" height="10" rx="3" fill="#8F5808"/>
+                <path d="M210 108 C222 124 224 138 210 144 C196 138 198 124 210 108 Z" fill="#F59E0B" class="diya-flame"/>
+                <path d="M210 118 C217 128 218 138 210 143 C202 138 203 128 210 118 Z" fill="#FEF3C7" class="diya-flame"/>
+
+                <g>
+                  <path d="M 44 150 Q 56 162 68 150 Z" fill="#E9BC62"/>
+                  <path d="M56 135 C61 142 61 148 56 150 C51 148 51 142 56 135 Z" fill="#FBBF24" class="diya-flame"/>
+                </g>
+                <g>
+                  <path d="M 352 150 Q 364 162 376 150 Z" fill="#E9BC62"/>
+                  <path d="M364 135 C369 142 369 148 364 150 C359 148 359 142 364 135 Z" fill="#FBBF24" class="diya-flame"/>
+                </g>
+              </svg>
+            </div>
+
+            <!-- Live Synced Status Bubbles from Store -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">
+              <div class="p-3 rounded-xl stage-pill float-bubble-1">
+                <div class="font-semibold" style="color: #34D399;" id="hero-stat-vendors">✓ 3/5 Confirmed</div>
+                <div class="text-[11px] mt-0.5" style="color: var(--stage-muted);">Vendors checked in</div>
+              </div>
+              <div class="p-3 rounded-xl stage-pill float-bubble-2">
+                <div class="font-semibold" style="color: var(--stage-zari);" id="hero-stat-rsvps">✓ 5 Guests</div>
+                <div class="text-[11px] mt-0.5" style="color: var(--stage-muted);">RSVPs received</div>
+              </div>
+              <div class="p-3 rounded-xl stage-pill float-bubble-3">
+                <div class="font-semibold" style="color: #F48FB1;">✓ Zero Chaos</div>
+                <div class="text-[11px] mt-0.5" style="color: var(--stage-muted);">Family enjoying freely</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SCROLL-DRIVEN PARALLAX CELEBRATION RIBBON -->
+  <div class="py-4 border-b overflow-hidden surface-subtle" style="border-color: var(--border-hairline);">
+    <div data-parallax-x="-0.08" class="whitespace-nowrap flex items-center justify-center gap-8 text-xs font-editorial italic tracking-wide" style="color: var(--accent-zari); will-change: transform;">
+      <span>✦ Morning Marigolds</span>
+      <span>✦ Midnight Sangeet</span>
+      <span>✦ Sacred Seven Vows</span>
+      <span>✦ Smiling Relatives</span>
+      <span>✦ Safe Advances</span>
+      <span>✦ Effortless Farewells</span>
+      <span>✦ Morning Marigolds</span>
+      <span>✦ Midnight Sangeet</span>
+    </div>
+  </div>
+
+  <!-- SECTION 1: SCROLL-ANIMATED WEDDING STORY -->
+  <section id="vibe" data-chapter="Your Wedding Day" class="py-16 lg:py-24 border-b reveal" style="border-color: var(--border-hairline);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div class="max-w-2xl">
+          <div class="text-xs uppercase tracking-widest font-semibold mb-2" style="color: var(--accent-maroon);">
+            Scroll Your Dream Weekend
+          </div>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-semibold tracking-tight">
+            You Be the Bride, the Groom, the Proud Parents.
+          </h2>
+          <p class="text-sm mt-2" style="color: var(--ink-secondary);">
+            Watch the sacred thread weave across your day as you scroll—every moment cared for quietly.
+          </p>
+        </div>
+        <div class="text-xs font-mono-num px-3.5 py-1.5 rounded-full surface-card shrink-0">
+          CELEBRATION FLOW: <strong id="weave-pct" style="color: var(--accent-maroon);">0%</strong>
+        </div>
+      </div>
+
+      <!-- Self-Drawing Scroll-Linked Golden Thread SVG -->
+      <div class="relative mb-8 hidden md:block">
+        <svg viewBox="0 0 1000 56" class="w-full h-14 overflow-visible" fill="none">
+          <path d="M 80 28 Q 290 4, 500 28 T 920 28" stroke="var(--border-strong)" stroke-width="2" stroke-dasharray="5 5"/>
+          <path id="scroll-weave-path" d="M 80 28 Q 290 4, 500 28 T 920 28"
+                stroke="var(--accent-maroon)" stroke-width="3.2" stroke-linecap="round"
+                stroke-dasharray="900" stroke-dashoffset="900"/>
+          <circle id="knot-0" cx="80" cy="28" r="8" fill="var(--bg-card)" stroke="var(--accent-zari)" stroke-width="3"/>
+          <circle id="knot-1" cx="500" cy="28" r="8" fill="var(--bg-card)" stroke="var(--accent-zari)" stroke-width="3"/>
+          <circle id="knot-2" cx="920" cy="28" r="8" fill="var(--bg-card)" stroke="var(--sem-emerald)" stroke-width="3"/>
+        </svg>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-7">
+        <div id="moment-0" class="scroll-moment-card rounded-3xl surface-card overflow-hidden reveal-card" style="transition-delay: 0ms;">
+          <div class="h-44 p-5 flex items-center justify-center relative" style="background: linear-gradient(135deg, #FEF3C7 0%, #FDE68A 100%);">
+            <svg viewBox="0 0 240 130" class="w-full h-full" fill="none">
+              <circle cx="120" cy="65" r="32" fill="#F59E0B" fill-opacity="0.22"/>
+              <g class="mandala-spin">
+                <circle cx="120" cy="65" r="42" stroke="#D97706" stroke-width="1.5" stroke-dasharray="6 6"/>
+              </g>
+              <circle cx="120" cy="65" r="20" fill="#F59E0B"/>
+              <path d="M 45 25 Q 120 55 195 25" stroke="#B45309" stroke-width="2.5" class="sway-garland"/>
+              <circle cx="82" cy="36" r="5" fill="#EA580C"/>
+              <circle cx="120" cy="40" r="6" fill="#FBBF24"/>
+              <circle cx="158" cy="36" r="5" fill="#EA580C"/>
+            </svg>
+            <span class="absolute top-3.5 left-4 px-2.5 py-1 rounded-full text-[10px] font-semibold" style="background: #FFFFFF; color: #92400E;">Morning • Haldi</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-editorial text-xl font-semibold mb-2">Covered in Haldi, Zero Worry</h3>
+            <p class="text-xs leading-relaxed" style="color: var(--ink-secondary);">
+              You're laughing under marigold showers with cousins. Meanwhile, we've already checked morning flower deliveries and mehendi artists arrived on time.
+            </p>
+          </div>
+        </div>
+
+        <div id="moment-1" class="scroll-moment-card rounded-3xl surface-card overflow-hidden reveal-card" style="transition-delay: 120ms;">
+          <div class="h-44 p-5 flex items-center justify-center relative" style="background: linear-gradient(135deg, #2B1222 0%, #4C1D35 100%);">
+            <svg viewBox="0 0 240 130" class="w-full h-full" fill="none">
+              <circle cx="46" cy="28" r="2.2" fill="#E9BC62" class="star-twinkle"/>
+              <circle cx="192" cy="30" r="2.5" fill="#F48FB1" class="star-twinkle-2"/>
+              <circle cx="120" cy="20" r="2" fill="#FFFFFF" class="star-twinkle"/>
+              <path d="M 55 105 L 85 40 L 115 105" stroke="#E9BC62" stroke-opacity="0.25" stroke-width="18" stroke-linecap="round"/>
+              <path d="M 125 105 L 155 40 L 185 105" stroke="#F48FB1" stroke-opacity="0.22" stroke-width="18" stroke-linecap="round"/>
+              <circle cx="120" cy="68" r="24" fill="#E9BC62" fill-opacity="0.2" stroke="#E9BC62" stroke-width="1.5"/>
+              <path d="M108 74 L116 56 L124 72 L132 58" stroke="#FBF8F3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="absolute top-3.5 left-4 px-2.5 py-1 rounded-full text-[10px] font-semibold" style="background: rgba(255,255,255,0.14); color: #FBF8F3;">Evening • Sangeet</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-editorial text-xl font-semibold mb-2">Dance Till Midnight Uninterrupted</h3>
+            <p class="text-xs leading-relaxed" style="color: var(--ink-secondary);">
+              Your friends are on stage. Soundchecks finished early, hotel curfews transition smoothly indoors, and your family never once checks a watch.
+            </p>
+          </div>
+        </div>
+
+        <div id="moment-2" class="scroll-moment-card rounded-3xl surface-card overflow-hidden reveal-card" style="transition-delay: 240ms;">
+          <div class="h-44 p-5 flex items-center justify-center relative" style="background: linear-gradient(135deg, #FDF2F4 0%, #FCE7EB 100%);">
+            <svg viewBox="0 0 240 130" class="w-full h-full" fill="none">
+              <path d="M 62 114 L 62 56 Q 120 14 178 56 L 178 114" stroke="#7C1D26" stroke-width="2.4"/>
+              <path d="M 76 114 L 76 62 Q 120 28 164 62 L 164 114" stroke="#C58B2A" stroke-width="1.2" stroke-dasharray="4 3"/>
+              <rect x="102" y="102" width="36" height="8" rx="2" fill="#8F5808"/>
+              <path d="M120 70 C130 84 131 96 120 101 C109 96 110 84 120 70 Z" fill="#EA580C" class="diya-flame"/>
+              <path d="M120 79 C125 87 126 95 120 99 C114 95 115 87 120 79 Z" fill="#FEF3C7" class="diya-flame"/>
+            </svg>
+            <span class="absolute top-3.5 left-4 px-2.5 py-1 rounded-full text-[10px] font-semibold" style="background: #FFFFFF; color: #7C1D26;">Sacred • Pheras</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-editorial text-xl font-semibold mb-2">Pure Presence Around the Agni</h3>
+            <p class="text-xs leading-relaxed" style="color: var(--ink-secondary);">
+              Holding hands for the seven vows—knowing guests arrived comfortably, the mandap is glowing, and every vendor is cared for cleanly.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: INTERACTIVE CEREMONY STAGE -->
+  <section id="ceremonies" data-chapter="Every Ceremony" class="py-16 lg:py-24 border-b surface-subtle reveal" style="border-color: var(--border-hairline);">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <div class="text-xs uppercase tracking-widest font-semibold mb-2" style="color: var(--accent-zari);">
+          Tap Any Ceremony
+        </div>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-semibold tracking-tight">
+          From the First Invite to Your Honeymoon
+        </h2>
+      </div>
+
+      <div id="ceremony-tabs" class="flex flex-wrap items-center justify-center gap-2.5 mb-8"></div>
+      <div id="ceremony-stage" class="rounded-3xl surface-card p-7 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center"></div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE COUPLE TOOLS SHOWCASE (DIRECT LINKS TO WORKING WORKSPACE & PATRIKA) -->
+  <section data-chapter="Interactive Tools" class="py-16 lg:py-22 border-b reveal" style="border-color: var(--border-hairline);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+      <a href="portal.html" class="p-7 rounded-3xl surface-card surface-card-hover block group reveal-card" style="transition-delay: 0ms;">
+        <div class="flex items-center justify-between mb-4">
+          <span class="px-3 py-1 rounded-full text-[11px] font-semibold" style="background-color: var(--accent-maroon-bg); color: var(--accent-maroon);">Interactive App</span>
+          <span class="text-sm group-hover:translate-x-1 transition-transform">→</span>
+        </div>
+        <h3 class="font-editorial text-2xl font-semibold mb-2">My Wedding Space</h3>
+        <p class="text-xs leading-relaxed" style="color: var(--ink-secondary);">
+          Set your own wedding date and names, manage vendors, send 1-click polite check-ins, and track guest airport pickups live.
+        </p>
+      </a>
+
+      <a href="patrika.html" class="p-7 rounded-3xl surface-card surface-card-hover block group reveal-card" style="transition-delay: 100ms;">
+        <div class="flex items-center justify-between mb-4">
+          <span class="px-3 py-1 rounded-full text-[11px] font-semibold" style="background-color: var(--accent-zari-bg); color: var(--accent-zari);">Live Invite Studio</span>
+          <span class="text-sm group-hover:translate-x-1 transition-transform">→</span>
+        </div>
+        <h3 class="font-editorial text-2xl font-semibold mb-2">Royal Digital Patrika &amp; RSVP</h3>
+        <p class="text-xs leading-relaxed" style="color: var(--ink-secondary);">
+          Preview your animated wedding invitation card in your chosen theme, collect guest RSVPs &amp; blessings, and print or share cleanly.
+        </p>
+      </a>
+    </div>
+  </section>
+
+  <!-- DESTINATION MARQUEE -->
+  <div class="py-5 border-b overflow-hidden surface-subtle" style="border-color: var(--border-hairline);">
+    <div class="marquee-track flex items-center gap-10 text-xs font-editorial italic tracking-wide" style="color: var(--ink-secondary);">
+      <span>✦ Udaipur Lake Palaces</span>
+      <span>✦ Jaipur Royal Havelis</span>
+      <span>✦ Goa Beachfront Resorts</span>
+      <span>✦ Delhi &amp; NCR Farmhouses</span>
+      <span>✦ Mumbai Sea-View Clubs</span>
+      <span>✦ Jim Corbett Wilderness</span>
+      <span>✦ Kerala Backwaters</span>
+      <span>✦ Dubai &amp; Abu Dhabi</span>
+      <span>✦ Udaipur Lake Palaces</span>
+      <span>✦ Jaipur Royal Havelis</span>
+      <span>✦ Goa Beachfront Resorts</span>
+      <span>✦ Delhi &amp; NCR Farmhouses</span>
+      <span>✦ Mumbai Sea-View Clubs</span>
+      <span>✦ Jim Corbett Wilderness</span>
+      <span>✦ Kerala Backwaters</span>
+      <span>✦ Dubai &amp; Abu Dhabi</span>
+    </div>
+  </div>
+
+  <!-- SECTION 3: LOVE STORIES WITH WORKING CITY FILTER -->
+  <section id="stories" data-chapter="Love Stories" class="py-16 lg:py-24 border-b reveal" style="border-color: var(--border-hairline);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <div class="text-xs uppercase tracking-widest font-semibold mb-2" style="color: var(--accent-maroon);">Real Wedding Stories</div>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-semibold tracking-tight">Weddings That Felt Like Magic</h2>
+        </div>
+        <div id="story-filters" class="flex flex-wrap gap-2"></div>
+      </div>
+
+      <div id="story-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: SIMPLE WEDDING PACKAGES -->
+  <section id="packages" data-chapter="Packages" class="py-16 lg:py-24 border-b surface-subtle reveal" style="border-color: var(--border-hairline);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <div class="text-xs uppercase tracking-widest font-semibold mb-2" style="color: var(--accent-zari);">Simple Wedding Packages</div>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-semibold tracking-tight">Enjoy Every Moment. We've Got the Rest.</h2>
+
+        <div class="inline-flex p-1 rounded-full text-xs mt-6" style="background-color: var(--bg-card); border: 1px solid var(--border-hairline);">
+          <button id="price-b2c" onclick="setPricingMode('b2c')" class="px-5 py-2 rounded-full font-semibold btn-primary cursor-pointer">
+            For Couples &amp; Families
+          </button>
+          <button id="price-b2b" onclick="setPricingMode('b2b')" class="px-5 py-2 rounded-full font-medium cursor-pointer transition" style="color: var(--ink-secondary);">
+            For Wedding Planners
+          </button>
+        </div>
+      </div>
+
+      <div id="pricing-cards" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+
+      <!-- Mini Budget Reassurance Bar (Synced to SutraStore) -->
+      <div class="max-w-2xl mx-auto mt-10 p-5 rounded-2xl surface-card flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="w-full sm:w-1/2 space-y-1.5">
+          <div class="flex justify-between text-xs">
+            <span class="font-medium" style="color: var(--ink-secondary);">Your Wedding Budget</span>
+            <span id="mini-budget-label" class="font-editorial font-bold text-base" style="color: var(--accent-maroon);">₹80 Lakhs</span>
+          </div>
+          <input id="mini-budget" type="range" min="40" max="250" step="10" value="80" oninput="updateMiniSlider()" class="w-full sutra-range" />
+        </div>
+        <div class="text-xs text-center sm:text-right">
+          <div class="font-semibold" id="mini-rec-text">Recommended: Gold Sovereign (1.2% of budget)</div>
+          <div style="color: var(--ink-muted);" id="mini-hours-text">Gives your family ~175 hours of celebration back</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div>
+        <div class="flex items-center gap-2.5">
+          <span class="font-editorial text-xl font-bold tracking-[0.2em]" style="color: var(--accent-maroon);">SUTRA</span>
+          <span class="text-xs" style="color: var(--ink-muted);">— Made for Unforgettable Indian Weddings</span>
+        </div>
+        <p class="text-xs mt-2 max-w-md" style="color: var(--ink-muted);">
+          Your wedding deserves to be lived in the moment, not managed on a phone screen.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="portal.html" class="px-5 py-3 rounded-xl btn-secondary text-xs font-semibold">Open Wedding Space</a>
+        <button onclick="openModal('Gold Sovereign')" class="px-6 py-3 rounded-xl btn-primary text-xs font-semibold cursor-pointer">
+          Book Free Walkthrough
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING SCROLL CHAPTER INDICATOR -->
+  <div class="fixed bottom-5 left-5 z-30 hidden md:flex items-center gap-2 px-3.5 py-2 rounded-full surface-card text-[11px] font-medium pointer-events-none">
+    <span class="w-2 h-2 rounded-full live-dot" style="background-color: var(--accent-maroon);"></span>
+    <span id="scroll-chapter-label">Welcome</span>
+  </div>
+
+  <!-- PATRIKA CONSULTATION MODAL -->
+  <div id="sutra-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 modal-overlay">
+    <div class="w-full max-w-md rounded-2xl surface-card overflow-hidden animate-scene relative">
+      <div class="h-2 w-full" style="background: linear-gradient(90deg, #7C1D26, #E9BC62, #7C1D26);"></div>
+      <div class="px-6 py-4 border-b flex items-center justify-between" style="border-color: var(--border-hairline);">
+        <div>
+          <div class="text-[10px] uppercase tracking-widest font-semibold" style="color: var(--accent-zari);">Shubh Aarambh • Free Consultation</div>
+          <h3 class="font-editorial text-xl font-semibold">Let's Plan Your Celebration</h3>
+        </div>
+        <button onclick="closeModal()" class="w-8 h-8 rounded-lg flex items-center justify-center cursor-pointer" style="color: var(--ink-muted); background-color: var(--bg-subtle);">✕</button>
+      </div>
+
+      <form id="modal-form" onsubmit="submitModal(event)" class="p-6 space-y-4 text-xs">
+        <div>
+          <label class="block font-semibold mb-1.5">Bride &amp; Groom's Names</label>
+          <input id="modal-names" required type="text" placeholder="e.g., Ananya &amp; Kabir" class="w-full px-3.5 py-2.5 rounded-xl focus:outline-none" style="background-color: var(--bg-subtle); border: 1px solid var(--border-hairline); color: var(--ink-primary);" />
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block font-semibold mb-1.5">City</label>
+            <input id="modal-city" required type="text" placeholder="e.g., Udaipur" class="w-full px-3.5 py-2.5 rounded-xl focus:outline-none" style="background-color: var(--bg-subtle); border: 1px solid var(--border-hairline); color: var(--ink-primary);" />
+          </div>
+          <div>
+            <label class="block font-semibold mb-1.5">Package</label>
+            <input id="modal-plan-input" type="text" value="Gold Sovereign" readonly class="w-full px-3.5 py-2.5 rounded-xl font-semibold focus:outline-none" style="background-color: var(--accent-zari-bg); border: 1px solid var(--accent-zari-border); color: var(--accent-zari);" />
+          </div>
+        </div>
+        <div>
+          <label class="block font-semibold mb-1.5">WhatsApp Number</label>
+          <input id="modal-phone" required type="tel" placeholder="+91 98XXX XXXXX" class="w-full px-3.5 py-2.5 rounded-xl focus:outline-none" style="background-color: var(--bg-subtle); border: 1px solid var(--border-hairline); color: var(--ink-primary);" />
+        </div>
+        <button type="submit" class="w-full py-3 rounded-xl btn-primary font-semibold text-xs tracking-wide cursor-pointer">
+          Save &amp; Send Sample Wedding Plan
+        </button>
+      </form>
+
+      <div id="modal-success" class="hidden p-7 text-center space-y-4">
+        <div class="mx-auto w-20 h-20 flex items-center justify-center seal-stamp">
+          <svg viewBox="0 0 80 80" class="w-20 h-20">
+            <circle cx="40" cy="40" r="34" fill="var(--accent-maroon)" stroke="var(--accent-zari)" stroke-width="2" stroke-dasharray="3 2"/>
+            <circle cx="40" cy="40" r="27" fill="none" stroke="#FBF8F3" stroke-width="1" stroke-opacity="0.6"/>
+            <text x="40" y="37" text-anchor="middle" fill="#FBF8F3" font-size="9" font-family="Georgia, serif" font-weight="bold" letter-spacing="1.5">SUTRA</text>
+            <text x="40" y="49" text-anchor="middle" fill="#E9BC62" font-size="6.5" font-family="monospace" letter-spacing="1">SEALED ✓</text>
+          </svg>
+        </div>
+        <h4 class="font-editorial text-xl font-semibold">Badhai Ho! Walkthrough Booked</h4>
+        <p id="modal-confirm-ref" class="text-xs leading-relaxed" style="color: var(--ink-secondary);"></p>
+        <div class="flex justify-center gap-2.5">
+          <a href="portal.html" class="px-4 py-2 rounded-xl btn-primary text-xs font-semibold">Open Wedding Space</a>
+          <button onclick="closeModal()" class="px-4 py-2 rounded-xl btn-secondary text-xs font-semibold cursor-pointer">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/store.js"></script>
+  <script src="assets/motion.js"></script>
+  <script>
+    // Sync Hero from Shared Couple Store
+    function syncHeroFromStore() {
+      const state = SutraStore.loadState();
+      SutraStore.applyTheme(state.theme);
+
+      const badge = document.getElementById('hero-couple-badge');
+      if (badge) badge.textContent = `${state.couple.bride} & ${state.couple.groom} • ${state.couple.city}`;
+
+      const confirmed = state.vendors.filter(v => v.status === 'confirmed' || v.status === 'paid').length;
+      const vEl = document.getElementById('hero-stat-vendors');
+      if (vEl) vEl.textContent = `✓ ${confirmed}/${state.vendors.length} Confirmed`;
+
+      const totalGuests = state.rsvps.reduce((sum, r) => sum + (parseInt(r.guests, 10) || 1), 0);
+      const rEl = document.getElementById('hero-stat-rsvps');
+      if (rEl) rEl.textContent = `✓ ${totalGuests} Guests`;
+
+      const slider = document.getElementById('mini-budget');
+      if (slider) {
+        slider.value = state.couple.budgetLakhs || 80;
+        updateMiniSlider(false);
+      }
+
+      // Live Date Countdown to couple's wedding date
+      function tickDate() {
+        const target = new Date(`${state.couple.date}T16:30:00`);
+        const diff = Math.max(0, target.getTime() - Date.now());
+        const days = Math.floor(diff / 86400000);
+        const hrs = String(Math.floor((diff % 86400000) / 3600000)).padStart(2, '0');
+        const mins = String(Math.floor((diff % 3600000) / 60000)).padStart(2, '0');
+        const secs = String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
+        const cd = document.getElementById('live-countdown');
+        if (cd) cd.textContent = days > 0 ? `${days}d ${hrs}h ${mins}m` : `${hrs}:${mins}:${secs}`;
+      }
+      tickDate();
+      setInterval(tickDate, 1000);
+    }
+
+    // Interactive 5-Ceremony Stage
+    const ceremonies = [
+      {
+        name: "Haldi & Mehendi",
+        tag: "Morning Sunshine",
+        headline: "Marigolds fresh at sunrise, artists right on time.",
+        copy: "While you're smeared in haldi and laughing with family, we quietly confirm flower vans arrived fresh and mehendi artists reached the lawn early.",
+        perks: ["Early-morning flower checks", "Guest welcome hampers tracked"],
+        svg: `<svg viewBox="0 0 240 160" class="w-full h-44" fill="none"><circle cx="120" cy="80" r="46" fill="#FBBF24" fill-opacity="0.22"/><circle cx="120" cy="80" r="56" stroke="#D97706" stroke-width="1.5" stroke-dasharray="6 6" class="mandala-spin"/><circle cx="120" cy="80" r="26" fill="#F59E0B"/><path d="M 35 28 Q 120 68 205 28" stroke="#9A3412" stroke-width="3" class="sway-garland"/><circle cx="80" cy="43" r="5" fill="#EA580C"/><circle cx="120" cy="48" r="6" fill="#FBBF24"/><circle cx="160" cy="43" r="5" fill="#EA580C"/></svg>`
+      },
+      {
+        name: "Sangeet Night",
+        tag: "Starlight & Dance",
+        headline: "Stage lights sparkling, party rolling smoothly indoors.",
+        copy: "Soundchecks finish hours before guests walk in, performer pickups run on schedule, and late-night music shifts indoors without killing the vibe.",
+        perks: ["Soundcheck verified hours early", "Seamless late-night ballroom shift"],
+        svg: `<svg viewBox="0 0 240 160" class="w-full h-44" fill="none"><rect width="240" height="160" rx="18" fill="#1E1019"/><circle cx="48" cy="34" r="2.2" fill="#E9BC62" class="star-twinkle"/><circle cx="192" cy="38" r="2.5" fill="#F48FB1" class="star-twinkle-2"/><circle cx="122" cy="24" r="2" fill="#FFFFFF" class="star-twinkle"/><path d="M 55 130 L 85 45 L 115 130" stroke="#E9BC62" stroke-opacity="0.25" stroke-width="18" stroke-linecap="round"/><path d="M 125 130 L 155 45 L 185 130" stroke="#F48FB1" stroke-opacity="0.22" stroke-width="18" stroke-linecap="round"/><circle cx="120" cy="84" r="26" fill="#E9BC62" fill-opacity="0.2" stroke="#E9BC62" stroke-width="1.5"/><path d="M106 90 L115 70 L124 88 L134 72" stroke="#FBF8F3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`
+      },
+      {
+        name: "Baraat & Pheras",
+        tag: "Sacred Muhurat",
+        headline: "Every blessing ready before the Baraat reaches the gate.",
+        copy: "Dhol walas, vintage cars, pandit samagri, and mandap roses are all double-checked well before your auspicious hour—with zero last-minute calls.",
+        perks: ["Mandap setup photo-verified", "Baraat & pandit essentials synced"],
+        svg: `<svg viewBox="0 0 240 160" class="w-full h-44" fill="none"><path d="M 56 142 L 56 64 Q 120 16 184 64 L 184 142" stroke="#7C1D26" stroke-width="2.6"/><path d="M 72 142 L 72 72 Q 120 32 168 72 L 168 142" stroke="#C58B2A" stroke-width="1.3" stroke-dasharray="4 3"/><rect x="98" y="128" width="44" height="9" rx="3" fill="#8F5808"/><path d="M120 88 C132 104 134 120 120 126 C106 120 108 104 120 88 Z" fill="#EA580C" class="diya-flame"/><path d="M120 98 C126 108 127 118 120 124 C113 118 114 108 120 98 Z" fill="#FEF3C7" class="diya-flame"/></svg>`
+      },
+      {
+        name: "Reception & Vidaai",
+        tag: "Graceful Farewells",
+        headline: "Smiling goodbyes and effortless guest departures.",
+        copy: "Every relative's airport cab matches their flight time, hotel security deposits stay protected, and you never touch a stack of cash envelopes.",
+        perks: ["Flight-synced airport goodbyes", "Cash-free vendor settlements"],
+        svg: `<svg viewBox="0 0 240 160" class="w-full h-44" fill="none"><circle cx="120" cy="80" r="52" stroke="#8F5808" stroke-width="1.4" stroke-dasharray="5 5" class="mandala-spin"/><path d="M85 95 C85 70 120 50 120 50 C120 50 155 70 155 95 C155 112 138 122 120 122 C102 122 85 112 85 95 Z" fill="#7C1D26" fill-opacity="0.14" stroke="#7C1D26" stroke-width="2"/><circle cx="120" cy="88" r="14" fill="#E9BC62"/><circle cx="62" cy="44" r="3" fill="#E9BC62" class="star-twinkle"/><circle cx="178" cy="44" r="3" fill="#7C1D26" class="star-twinkle-2"/></svg>`
+      },
+      {
+        name: "Honeymoon & After",
+        tag: "Post-Wedding Bliss",
+        headline: "Enjoy your honeymoon—we chase your wedding film.",
+        copy: "We follow up on edited photos and films, ship bridal lehengas & gifts back home safely, and guide you smoothly through marriage paperwork.",
+        perks: ["Album & video delivery follow-ups", "Outfits & gifts shipped home"],
+        svg: `<svg viewBox="0 0 240 160" class="w-full h-44" fill="none"><rect x="64" y="42" width="112" height="78" rx="14" fill="#FDF6E7" stroke="#8F5808" stroke-width="2"/><path d="M64 56 L120 92 L176 56" stroke="#7C1D26" stroke-width="2" stroke-linecap="round"/><circle cx="120" cy="92" r="11" fill="#7C1D26"/><path d="M115 92 L119 96 L126 88" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`
+      }
+    ];
+
+    function selectCeremony(idx) {
+      document.getElementById('ceremony-tabs').innerHTML = ceremonies.map((c, i) => `
+        <button onclick="selectCeremony(${i})" class="px-5 py-2.5 rounded-full text-xs font-semibold transition-all cursor-pointer ${i === idx ? 'btn-primary' : 'btn-secondary'}">${c.name}</button>
+      `).join('');
+
+      const c = ceremonies[idx];
+      document.getElementById('ceremony-stage').innerHTML = `
+        <div class="lg:col-span-5 rounded-2xl surface-subtle p-5 flex items-center justify-center animate-scene" style="border: 1px solid var(--border-hairline);">${c.svg}</div>
+        <div class="lg:col-span-7 space-y-4 animate-scene">
+          <span class="inline-block px-3 py-1 rounded-full text-[11px] font-semibold" style="background-color: var(--accent-zari-bg); color: var(--accent-zari); border: 1px solid var(--accent-zari-border);">${c.tag}</span>
+          <h3 class="font-editorial text-2xl sm:text-3xl font-semibold">${c.headline}</h3>
+          <p class="text-sm leading-relaxed" style="color: var(--ink-secondary);">${c.copy}</p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            ${c.perks.map(p => `<span class="px-3.5 py-1.5 rounded-full text-xs font-medium flex items-center gap-2" style="background-color: var(--sem-emerald-bg); color: var(--sem-emerald); border: 1px solid var(--sem-emerald-border);"><span>✓</span> ${p}</span>`).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // Filterable Love Stories
+    const storiesData = [
+      { city: 'Udaipur', quote: "My dad didn't make a single stressful vendor call all weekend in Udaipur—he just danced at my Baraat with his brothers.", author: "Rhea & Siddharth", place: "Udaipur Palace Wedding" },
+      { city: 'Jaipur', quote: "Our flowers got stuck on the highway before the Pheras. SUTRA quietly arranged fresh backups and sent us one happy green update.", author: "Meera Kapoor", place: "Mother of the Bride • Jaipur" },
+      { city: 'Goa', quote: "Our beach sunset Pheras and airport guest shuttles ran like poetry. We genuinely felt like guests at our own wedding.", author: "Devika & Arjun", place: "South Goa Resort Wedding" },
+      { city: 'Mumbai', quote: "Our planners could finally focus on design and our guests—everything from airport cabs to album delivery ran effortlessly.", author: "Studio Vivaah Atelier", place: "Luxury Wedding Planner • Mumbai" }
+    ];
+
+    function filterStories(city) {
+      const cities = ['All', 'Udaipur', 'Jaipur', 'Goa', 'Mumbai'];
+      document.getElementById('story-filters').innerHTML = cities.map(c => `
+        <button onclick="filterStories('${c}')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold cursor-pointer ${city === c ? 'btn-primary' : 'btn-secondary'}">${c}</button>
+      `).join('');
+
+      const list = city === 'All' ? storiesData.slice(0, 3) : storiesData.filter(s => s.city === city);
+      document.getElementById('story-grid').innerHTML = list.map((s, i) => `
+        <div class="p-7 rounded-2xl surface-card surface-card-hover flex flex-col justify-between animate-scene" style="animation-delay: ${i * 60}ms;">
+          <div>
+            <div class="text-sm mb-3" style="color: var(--accent-zari);">★★★★★</div>
+            <p class="font-editorial italic text-base leading-relaxed mb-6">"${s.quote}"</p>
+          </div>
+          <div class="pt-4 border-t text-xs" style="border-color: var(--border-hairline);">
+            <div class="font-semibold">${s.author}</div>
+            <div style="color: var(--ink-muted);">${s.place}</div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Packages & Budget Slider
+    const pricingData = {
+      b2c: [
+        { eyebrow: "City Celebrations", name: "Silver Celebration", price: "₹49,999", unit: "complete wedding", desc: "Ideal for city weddings where you want every vendor confirmed and every deposit safe.", featured: false, features: ["Friendly phone follow-ups for up to 25 vendors", "Milestone payment protection for your family", "Calm daily WhatsApp summary"] },
+        { eyebrow: "Most Couples Choose", name: "Gold Sovereign", price: "₹99,999", unit: "complete wedding", desc: "Full peace of mind for multi-day celebrations with backup arrangements included.", featured: true, features: ["Up to 50 vendors across all ceremonies", "Instant backup arrangements if a vendor delays", "Photo checks & doorstep gift/outfit delivery"] },
+        { eyebrow: "Palace & Destination", name: "Platinum Royal", price: "₹1,89,999", unit: "complete wedding", desc: "White-glove concierge covering airport pickups, hotel check-ins, and honeymoon follow-ups.", featured: false, features: ["Unlimited vendors & flight-synced guest pickups", "Inter-city decor & bridal trousseau delivery", "Album follow-ups & post-wedding shipping home"] }
+      ],
+      b2b: [
+        { eyebrow: "Boutique Studios", name: "Studio Partner", price: "₹19,999", unit: "/ mo + ₹15k/wedding", desc: "Give your planning studio the effortless coordination power of a 12-person ops team.", featured: false, features: ["Runs invisibly under your studio's name", "Turns vendor quotes into automatic timelines", "Polite follow-up calls across every ceremony"] },
+        { eyebrow: "Growing Agencies", name: "Atelier Growth", price: "₹39,999", unit: "/ mo + ₹12k/wedding", desc: "Built for premier destination planners running overlapping weddings across cities.", featured: true, features: ["Live overview across all active weddings", "Protected vendor payouts & hamper tracking", "Custom approval rules per lead planner"] },
+        { eyebrow: "Palaces & Mega Houses", name: "Heritage Enterprise", price: "Custom", unit: "annual partnership", desc: "For 5-star venues and large wedding houses ensuring smooth vendor arrivals every day.", featured: false, features: ["Gate-entry & noise curfew peace of mind", "Dedicated regional phone concierge lines", "On-site launch support for your team"] }
+      ]
+    };
+
+    function setPricingMode(mode) {
+      const b2c = document.getElementById('price-b2c');
+      const b2b = document.getElementById('price-b2b');
+      const active = "px-5 py-2 rounded-full font-semibold btn-primary cursor-pointer";
+      const idle = "px-5 py-2 rounded-full font-medium cursor-pointer transition";
+      b2c.className = mode === 'b2c' ? active : idle;
+      b2b.className = mode === 'b2b' ? active : idle;
+      b2c.style.color = mode === 'b2c' ? '' : 'var(--ink-secondary)';
+      b2b.style.color = mode === 'b2b' ? '' : 'var(--ink-secondary)';
+
+      document.getElementById('pricing-cards').innerHTML = pricingData[mode].map(plan => `
+        <div class="p-7 rounded-2xl ${plan.featured ? 'surface-featured relative' : 'surface-card surface-card-hover'} flex flex-col justify-between animate-scene">
+          ${plan.featured ? `<span class="absolute -top-3 left-6 px-3 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider" style="background-color: var(--btn-primary-bg); color: var(--btn-primary-fg);">Most Loved</span>` : ''}
+          <div>
+            <div class="text-[11px] uppercase tracking-wider font-semibold" style="color: ${plan.featured ? 'var(--accent-zari)' : 'var(--ink-muted)'};">${plan.eyebrow}</div>
+            <h3 class="font-editorial text-2xl font-semibold mt-1">${plan.name}</h3>
+            <div class="mt-4 flex items-baseline gap-1.5">
+              <span class="font-editorial text-3xl font-bold">${plan.price}</span>
+              <span class="text-xs" style="color: var(--ink-muted);">${plan.unit}</span>
+            </div>
+            <p class="text-xs mt-2.5 leading-relaxed" style="color: var(--ink-secondary);">${plan.desc}</p>
+            <ul class="mt-6 pt-6 border-t space-y-2.5 text-xs" style="border-color: var(--border-hairline);">
+              ${plan.features.map(f => `<li class="flex items-start gap-2.5"><span class="font-bold mt-0.5" style="color: var(--sem-emerald);">✓</span><span style="color: ${plan.featured ? 'var(--ink-primary)' : 'var(--ink-secondary)'};">${f}</span></li>`).join('')}
+            </ul>
+          </div>
+          <button onclick="openModal('${plan.name}')" class="w-full mt-8 py-3 rounded-xl text-xs font-semibold cursor-pointer ${plan.featured ? 'btn-primary' : 'btn-secondary'}">
+            Choose ${plan.name}
+          </button>
+        </div>
+      `).join('');
+    }
+
+    function updateMiniSlider(persist = true) {
+      const b = parseInt(document.getElementById('mini-budget').value, 10);
+      document.getElementById('mini-budget-label').textContent = b >= 100
+        ? `₹${(b / 100).toFixed(1).replace(/\.0$/, '')} Cr`
+        : `₹${b} Lakhs`;
+      let tier = "Silver Celebration", fee = 49999;
+      if (b >= 150) { tier = "Platinum Royal"; fee = 189999; }
+      else if (b >= 70) { tier = "Gold Sovereign"; fee = 99999; }
+      const pct = ((fee / (b * 100000)) * 100).toFixed(1);
+      const hrs = Math.round(b * 2.2);
+      document.getElementById('mini-rec-text').textContent = `Recommended: ${tier} (${pct}% of budget)`;
+      document.getElementById('mini-hours-text').textContent = `Gives your family ~${hrs} hours of celebration back`;
+
+      if (persist) {
+        const s = SutraStore.loadState();
+        s.couple.budgetLakhs = b;
+        s.couple.packageName = tier;
+        SutraStore.saveState(s);
+      }
+    }
+
+    // Modal backed by SutraStore
+    function openModal(planName) {
+      const s = SutraStore.loadState();
+      document.getElementById('modal-names').value = `${s.couple.bride} & ${s.couple.groom}`;
+      document.getElementById('modal-city').value = s.couple.city;
+      document.getElementById('modal-plan-input').value = planName;
+      document.getElementById('modal-form').classList.remove('hidden');
+      document.getElementById('modal-success').classList.add('hidden');
+      const modal = document.getElementById('sutra-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('sutra-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function submitModal(e) {
+      e.preventDefault();
+      const names = document.getElementById('modal-names').value.trim();
+      const city = document.getElementById('modal-city').value.trim();
+      const plan = document.getElementById('modal-plan-input').value;
+      const phone = document.getElementById('modal-phone').value.trim();
+
+      const s = SutraStore.loadState();
+      const parts = names.split('&').map(x => x.trim()).filter(Boolean);
+      if (parts.length >= 2) {
+        s.couple.bride = parts[0];
+        s.couple.groom = parts[1];
+      }
+      if (city) s.couple.city = city;
+      s.couple.packageName = plan;
+      const refCode = 'SUTRA-' + String(Math.floor(1000 + Math.random() * 9000));
+      s.bookings.unshift({ ref: refCode, names, city, plan, phone, at: new Date().toLocaleDateString() });
+      SutraStore.saveState(s);
+      syncHeroFromStore();
+
+      document.getElementById('modal-confirm-ref').textContent = `Saved as ${refCode} for ${names} (${city}). Your wedding space is now personalized—open My Wedding Space to start adding vendors!`;
+      document.getElementById('modal-form').classList.add('hidden');
+      document.getElementById('modal-success').classList.remove('hidden');
+      SutraMotion.tossPetals();
+      SutraMotion.showToast(`Walkthrough booked (${refCode})`);
+    }
+
+    // Boot Page
+    syncHeroFromStore();
+    selectCeremony(0);
+    filterStories('All');
+    setPricingMode('b2c');
+    SutraMotion.initWeddingCanvas('zari-canvas');
+    SutraMotion.initScrollEngine();
+  </script>
+</body>
+</html>

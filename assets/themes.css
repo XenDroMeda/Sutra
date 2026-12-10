@@ -1,0 +1,406 @@
+/* =========================================================================
+   SUTRA WEDDING CONCIERGE — 5 CURATED WEDDING THEMES & MOTION SYSTEM
+   ========================================================================= */
+
+.font-editorial {
+  font-family: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+}
+.font-ui {
+  font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+.font-mono-num {
+  font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 1. SILK IVORY & BANARASI MAROON (Sacred Pheras) */
+body.palette-ivory {
+  --bg-page: #FBF8F3;
+  --bg-subtle: #F4EDE2;
+  --bg-card: #FFFFFF;
+  --border-hairline: #EAE0D2;
+  --border-strong: #D3C4AF;
+
+  --ink-primary: #1C1412;
+  --ink-secondary: #52443E;
+  --ink-muted: #72645C;
+
+  --btn-primary-bg: #7C1D26;
+  --btn-primary-fg: #FFFFFF;
+  --btn-primary-hover: #96242F;
+
+  --accent-zari: #8F5808;
+  --accent-zari-bg: #FDF6E7;
+  --accent-zari-border: #E5C887;
+
+  --accent-maroon: #7C1D26;
+  --accent-maroon-bg: #FDF2F4;
+  --accent-maroon-border: #F2C6CD;
+
+  --sem-emerald: #0F6E4E;
+  --sem-emerald-bg: #ECFDF5;
+  --sem-emerald-border: #A7F3D0;
+
+  --stage-bg: #180E14;
+  --stage-surface: #24151E;
+  --stage-border: #3E2533;
+  --stage-ink: #FBF8F3;
+  --stage-muted: #CCB9C0;
+  --stage-zari: #E9BC62;
+  --petal-a: 124, 29, 38;
+  --petal-b: 217, 119, 6;
+}
+
+/* 2. HALDI SUNSHINE & TERRACOTTA (Morning Marigold) */
+body.palette-marigold {
+  --bg-page: #FFFDF5;
+  --bg-subtle: #FEF3D6;
+  --bg-card: #FFFFFF;
+  --border-hairline: #F0DFB4;
+  --border-strong: #D9BF82;
+
+  --ink-primary: #1C1308;
+  --ink-secondary: #523F24;
+  --ink-muted: #756041;
+
+  --btn-primary-bg: #9A3412;
+  --btn-primary-fg: #FFFFFF;
+  --btn-primary-hover: #B43E16;
+
+  --accent-zari: #92400E;
+  --accent-zari-bg: #FEF3C7;
+  --accent-zari-border: #F59E0B;
+
+  --accent-maroon: #9A3412;
+  --accent-maroon-bg: #FFF1E6;
+  --accent-maroon-border: #FDBA74;
+
+  --sem-emerald: #0F6E4E;
+  --sem-emerald-bg: #ECFDF5;
+  --sem-emerald-border: #A7F3D0;
+
+  --stage-bg: #1E1208;
+  --stage-surface: #2B1A0C;
+  --stage-border: #4D3017;
+  --stage-ink: #FFFBEB;
+  --stage-muted: #DBC8AA;
+  --stage-zari: #FBBF24;
+  --petal-a: 234, 88, 12;
+  --petal-b: 245, 158, 11;
+}
+
+/* 3. MEHENDI EMERALD (Garden Courtyard) */
+body.palette-mehendi {
+  --bg-page: #F4FBF7;
+  --bg-subtle: #E5F4EB;
+  --bg-card: #FFFFFF;
+  --border-hairline: #CCE5D6;
+  --border-strong: #A6D1B8;
+
+  --ink-primary: #0F2419;
+  --ink-secondary: #2D4F3E;
+  --ink-muted: #4E6E5D;
+
+  --btn-primary-bg: #065F46;
+  --btn-primary-fg: #FFFFFF;
+  --btn-primary-hover: #047857;
+
+  --accent-zari: #8F5808;
+  --accent-zari-bg: #FEF7E6;
+  --accent-zari-border: #E5C887;
+
+  --accent-maroon: #065F46;
+  --accent-maroon-bg: #ECFDF5;
+  --accent-maroon-border: #A7F3D0;
+
+  --sem-emerald: #047857;
+  --sem-emerald-bg: #ECFDF5;
+  --sem-emerald-border: #6EE7B7;
+
+  --stage-bg: #0B1F16;
+  --stage-surface: #132E22;
+  --stage-border: #234D3A;
+  --stage-ink: #F4FBF7;
+  --stage-muted: #B6D3C4;
+  --stage-zari: #E9BC62;
+  --petal-a: 16, 185, 129;
+  --petal-b: 217, 119, 6;
+}
+
+/* 4. ROYAL JAIPUR ROSE (Palace Rosewater) */
+body.palette-jaipur {
+  --bg-page: #FFF6F8;
+  --bg-subtle: #FCE8EE;
+  --bg-card: #FFFFFF;
+  --border-hairline: #F3D1DC;
+  --border-strong: #E3AFC0;
+
+  --ink-primary: #271019;
+  --ink-secondary: #5E3544;
+  --ink-muted: #7C4F60;
+
+  --btn-primary-bg: #9D174D;
+  --btn-primary-fg: #FFFFFF;
+  --btn-primary-hover: #BE185D;
+
+  --accent-zari: #854D0E;
+  --accent-zari-bg: #FEF9C3;
+  --accent-zari-border: #EAB308;
+
+  --accent-maroon: #9D174D;
+  --accent-maroon-bg: #FDF2F8;
+  --accent-maroon-border: #F9A8D4;
+
+  --sem-emerald: #0F6E4E;
+  --sem-emerald-bg: #ECFDF5;
+  --sem-emerald-border: #A7F3D0;
+
+  --stage-bg: #240D17;
+  --stage-surface: #331422;
+  --stage-border: #542339;
+  --stage-ink: #FFF6F8;
+  --stage-muted: #E0BCCB;
+  --stage-zari: #F3CB79;
+  --petal-a: 190, 24, 93;
+  --petal-b: 244, 114, 182;
+}
+
+/* 5. SANGEET VELVET (Midnight Gala) */
+body.palette-velvet {
+  --bg-page: #110A0E;
+  --bg-subtle: #1A1016;
+  --bg-card: #1F131A;
+  --border-hairline: #36222C;
+  --border-strong: #4F3341;
+
+  --ink-primary: #FBF8F3;
+  --ink-secondary: #DCCED3;
+  --ink-muted: #AC98A0;
+
+  --btn-primary-bg: #E9BC62;
+  --btn-primary-fg: #160D12;
+  --btn-primary-hover: #F3CB79;
+
+  --accent-zari: #E9BC62;
+  --accent-zari-bg: rgba(233, 188, 98, 0.13);
+  --accent-zari-border: rgba(233, 188, 98, 0.34);
+
+  --accent-maroon: #F48FB1;
+  --accent-maroon-bg: rgba(244, 143, 177, 0.12);
+  --accent-maroon-border: rgba(244, 143, 177, 0.30);
+
+  --sem-emerald: #34D399;
+  --sem-emerald-bg: rgba(52, 211, 153, 0.12);
+  --sem-emerald-border: rgba(52, 211, 153, 0.28);
+
+  --stage-bg: #0B0609;
+  --stage-surface: #170D13;
+  --stage-border: #331F29;
+  --stage-ink: #FBF8F3;
+  --stage-muted: #C4AFB7;
+  --stage-zari: #E9BC62;
+  --petal-a: 244, 143, 177;
+  --petal-b: 233, 188, 98;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+  transition: background-color 0.4s ease, color 0.4s ease;
+  overflow-x: hidden;
+}
+
+.surface-subtle { background-color: var(--bg-subtle); transition: background-color 0.4s ease; }
+.surface-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-hairline);
+  box-shadow: 0 2px 8px rgba(28, 20, 18, 0.03), 0 16px 36px -18px rgba(124, 29, 38, 0.09);
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.38s ease, border-color 0.38s ease, background-color 0.4s ease;
+}
+.surface-card-hover:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent-zari-border);
+  box-shadow: 0 22px 46px -18px rgba(143, 88, 8, 0.22);
+}
+.surface-featured {
+  background-color: var(--bg-card);
+  border: 1.5px solid var(--accent-zari);
+  box-shadow: 0 20px 48px -18px rgba(143, 88, 8, 0.26);
+}
+
+.btn-primary {
+  background-color: var(--btn-primary-bg);
+  color: var(--btn-primary-fg);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.24s ease, box-shadow 0.24s ease;
+}
+.btn-primary:hover {
+  background-color: var(--btn-primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px -10px rgba(124, 29, 38, 0.42);
+}
+.btn-primary::after {
+  content: "";
+  position: absolute;
+  top: 0; left: -120%;
+  width: 60%; height: 100%;
+  background: linear-gradient(110deg, transparent, rgba(255, 255, 255, 0.25), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.7s ease;
+}
+.btn-primary:hover::after { left: 140%; }
+
+.btn-secondary {
+  background-color: var(--bg-card);
+  color: var(--ink-primary);
+  border: 1px solid var(--border-strong);
+  transition: all 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.btn-secondary:hover {
+  background-color: var(--bg-subtle);
+  transform: translateY(-2px);
+}
+
+.stage-frame {
+  background-color: var(--stage-bg);
+  color: var(--stage-ink);
+  border: 1px solid var(--stage-border);
+  box-shadow: 0 32px 70px -22px rgba(24, 14, 20, 0.48);
+}
+.stage-pill {
+  background-color: var(--stage-surface);
+  border: 1px solid var(--stage-border);
+}
+
+/* =========================================================================
+   MOTION GRAPHICS & SCROLL ANIMATION KEYFRAMES
+   ========================================================================= */
+@keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+.mandala-spin { animation: spinSlow 68s linear infinite; transform-origin: center; }
+.mandala-spin-rev { animation: spinRev 44s linear infinite; transform-origin: center; }
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+.float-slow { animation: floatSlow 6.2s ease-in-out infinite; }
+.float-bubble-1 { animation: floatSlow 4.8s ease-in-out infinite; }
+.float-bubble-2 { animation: floatSlow 5.4s ease-in-out 0.8s infinite; }
+.float-bubble-3 { animation: floatSlow 5.1s ease-in-out 1.5s infinite; }
+
+@keyframes diyaFlicker {
+  0%, 100% { transform: scaleY(1) scaleX(1); opacity: 0.95; }
+  35% { transform: scaleY(1.13) scaleX(0.94); opacity: 1; }
+  70% { transform: scaleY(0.92) scaleX(1.04); opacity: 0.88; }
+}
+.diya-flame { transform-origin: bottom center; animation: diyaFlicker 1.9s ease-in-out infinite; }
+
+@keyframes swayGarland {
+  0%, 100% { transform: rotate(-1.6deg); }
+  50% { transform: rotate(1.6deg); }
+}
+.sway-garland { transform-origin: top center; animation: swayGarland 4.2s ease-in-out infinite; }
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.35; transform: scale(0.85); }
+  50% { opacity: 1; transform: scale(1.28); }
+}
+.star-twinkle { transform-origin: center; animation: twinkle 2.4s ease-in-out infinite; }
+.star-twinkle-2 { transform-origin: center; animation: twinkle 3.1s ease-in-out 0.8s infinite; }
+
+@keyframes threadFlow { to { stroke-dashoffset: -48; } }
+.sutra-thread-dash { stroke-dasharray: 7 9; animation: threadFlow 2.2s linear infinite; }
+
+@keyframes pulseDot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(1.3); }
+}
+.live-dot { animation: pulseDot 2s ease-in-out infinite; }
+
+@keyframes marqueeScroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 30s linear infinite;
+}
+.marquee-track:hover { animation-play-state: paused; }
+
+@keyframes sceneEnter {
+  from { opacity: 0; transform: translateY(12px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.animate-scene { animation: sceneEnter 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+
+@keyframes sealStamp {
+  0% { opacity: 0; transform: scale(1.9) rotate(-18deg); }
+  70% { opacity: 1; transform: scale(0.94) rotate(-6deg); }
+  100% { opacity: 1; transform: scale(1) rotate(-8deg); }
+}
+.seal-stamp { animation: sealStamp 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+
+@keyframes popToast {
+  0% { opacity: 0; transform: translateY(16px) scale(0.96); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+.toast-enter { animation: popToast 0.3s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+
+/* Scroll-Reveal & Continuous Scroll-Focus Classes */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+.reveal-card {
+  opacity: 0;
+  transform: translateY(22px) scale(0.975);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.is-visible .reveal-card { opacity: 1; transform: translateY(0) scale(1); }
+
+.scroll-moment-card {
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.4s ease, box-shadow 0.4s ease;
+}
+.scroll-moment-card.moment-lit {
+  border-color: var(--accent-zari) !important;
+  box-shadow: 0 22px 48px -18px rgba(143, 88, 8, 0.28);
+  transform: translateY(-6px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mandala-spin, .mandala-spin-rev, .float-slow, .float-bubble-1, .float-bubble-2, .float-bubble-3, .diya-flame, .sway-garland, .star-twinkle, .star-twinkle-2, .sutra-thread-dash, .live-dot, .marquee-track, .seal-stamp {
+    animation: none !important;
+  }
+  .reveal, .reveal-card { opacity: 1; transform: none; transition: none; }
+}
+
+input[type="range"].sutra-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: var(--border-hairline);
+  outline: none;
+}
+input[type="range"].sutra-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: var(--btn-primary-bg);
+  border: 3px solid var(--bg-card);
+  box-shadow: 0 2px 10px rgba(124, 29, 38, 0.35);
+  cursor: pointer;
+}
+
+.modal-overlay {
+  background: rgba(24, 14, 20, 0.64);
+  backdrop-filter: blur(8px);
+}
